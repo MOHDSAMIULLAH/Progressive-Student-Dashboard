@@ -5,10 +5,10 @@ import { asyncHandler } from "../utils/http.js";
 
 const router = Router();
 
-router.use(requireAuth, requireRole("mentor"));
-
 router.get(
   "/mentor/dashboard",
+  requireAuth,
+  requireRole("mentor"),
   asyncHandler(async (req, res) => {
     res.json(await getMentorDashboard(req.user!.id));
   })
@@ -16,6 +16,8 @@ router.get(
 
 router.get(
   "/mentor/students",
+  requireAuth,
+  requireRole("mentor"),
   asyncHandler(async (req, res) => {
     res.json({ students: await getMentorStudents(req.user!.id) });
   })
