@@ -1,0 +1,73 @@
+<svg width="1440" height="920" viewBox="0 0 1440 920" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Mentor dashboard screenshot</title>
+  <desc id="desc">A mentor dashboard with summary metrics, assigned student roster, progress bars, and selected student recommendations.</desc>
+  <rect width="1440" height="920" fill="#f6f7fb"/>
+  <rect x="80" y="48" width="1280" height="824" rx="8" fill="#ffffff" stroke="#dce2ee"/>
+  <rect x="116" y="84" width="48" height="48" rx="8" fill="#16a34a"/>
+  <text x="180" y="101" fill="#667085" font-family="Arial" font-size="13" font-weight="700">MENTOR DASHBOARD</text>
+  <text x="180" y="129" fill="#182033" font-family="Arial" font-size="30" font-weight="800">Student progress overview</text>
+  <rect x="1240" y="86" width="42" height="42" rx="8" fill="#ffffff" stroke="#dce2ee"/>
+  <rect x="1292" y="86" width="42" height="42" rx="8" fill="#ffffff" stroke="#dce2ee"/>
+
+  <g font-family="Arial">
+    <rect x="116" y="168" width="288" height="112" rx="8" fill="#ffffff" stroke="#dce2ee"/>
+    <text x="140" y="205" fill="#667085" font-size="14" font-weight="700">Students</text>
+    <text x="140" y="255" fill="#182033" font-size="36" font-weight="800">3</text>
+
+    <rect x="420" y="168" width="288" height="112" rx="8" fill="#ffffff" stroke="#dce2ee"/>
+    <text x="444" y="205" fill="#667085" font-size="14" font-weight="700">Average progress</text>
+    <text x="444" y="255" fill="#182033" font-size="36" font-weight="800">58%</text>
+
+    <rect x="724" y="168" width="288" height="112" rx="8" fill="#ffffff" stroke="#dce2ee"/>
+    <text x="748" y="205" fill="#667085" font-size="14" font-weight="700">Completed lessons</text>
+    <text x="748" y="255" fill="#182033" font-size="36" font-weight="800">14</text>
+
+    <rect x="1028" y="168" width="288" height="112" rx="8" fill="#ffffff" stroke="#dce2ee"/>
+    <text x="1052" y="205" fill="#667085" font-size="14" font-weight="700">Needs support</text>
+    <text x="1052" y="255" fill="#182033" font-size="36" font-weight="800">1</text>
+  </g>
+
+  <rect x="116" y="304" width="440" height="532" rx="8" fill="#ffffff" stroke="#dce2ee"/>
+  <text x="140" y="336" fill="#667085" font-family="Arial" font-size="13" font-weight="700">ROSTER</text>
+  <text x="140" y="362" fill="#182033" font-family="Arial" font-size="20" font-weight="800">Assigned students</text>
+
+  <rect x="140" y="392" width="392" height="84" rx="8" fill="#fbfcff" stroke="#2563eb" stroke-width="2"/>
+  <text x="162" y="426" fill="#182033" font-family="Arial" font-size="18" font-weight="800">Zara Khan</text>
+  <text x="162" y="452" fill="#667085" font-family="Arial" font-size="14" font-weight="700">student@progress.local</text>
+  <text x="462" y="436" fill="#182033" font-family="Arial" font-size="18" font-weight="800">44%</text>
+
+  <rect x="140" y="494" width="392" height="84" rx="8" fill="#fbfcff" stroke="#dce2ee"/>
+  <text x="162" y="528" fill="#182033" font-family="Arial" font-size="18" font-weight="800">Maya Chen</text>
+  <text x="162" y="554" fill="#667085" font-family="Arial" font-size="14" font-weight="700">maya@progress.local</text>
+  <text x="462" y="538" fill="#182033" font-family="Arial" font-size="18" font-weight="800">88%</text>
+
+  <rect x="140" y="596" width="392" height="84" rx="8" fill="#fbfcff" stroke="#dce2ee"/>
+  <text x="162" y="630" fill="#182033" font-family="Arial" font-size="18" font-weight="800">Arjun Patel</text>
+  <text x="162" y="656" fill="#667085" font-family="Arial" font-size="14" font-weight="700">arjun@progress.local</text>
+  <text x="462" y="640" fill="#182033" font-family="Arial" font-size="18" font-weight="800">25%</text>
+
+  <rect x="580" y="304" width="736" height="532" rx="8" fill="#ffffff" stroke="#dce2ee"/>
+  <text x="604" y="336" fill="#667085" font-family="Arial" font-size="13" font-weight="700">STUDENT DETAIL</text>
+  <text x="604" y="362" fill="#182033" font-family="Arial" font-size="20" font-weight="800">Zara Khan</text>
+  <rect x="604" y="392" width="206" height="74" rx="8" fill="#fbfcff" stroke="#dce2ee"/>
+  <text x="626" y="423" fill="#667085" font-family="Arial" font-size="13" font-weight="700">Last active</text>
+  <text x="626" y="449" fill="#182033" font-family="Arial" font-size="18" font-weight="800">May 1</text>
+  <rect x="828" y="392" width="206" height="74" rx="8" fill="#fbfcff" stroke="#dce2ee"/>
+  <text x="850" y="423" fill="#667085" font-family="Arial" font-size="13" font-weight="700">Study time</text>
+  <text x="850" y="449" fill="#182033" font-family="Arial" font-size="18" font-weight="800">5h 15m</text>
+  <rect x="1052" y="392" width="206" height="74" rx="8" fill="#fbfcff" stroke="#dce2ee"/>
+  <text x="1074" y="423" fill="#667085" font-family="Arial" font-size="13" font-weight="700">Courses</text>
+  <text x="1074" y="449" fill="#182033" font-family="Arial" font-size="18" font-weight="800">4</text>
+
+  <line x1="638" y1="720" x2="1220" y2="720" stroke="#dce2ee"/>
+  <line x1="638" y1="650" x2="1220" y2="650" stroke="#dce2ee"/>
+  <line x1="638" y1="580" x2="1220" y2="580" stroke="#dce2ee"/>
+  <rect x="674" y="548" width="80" height="172" rx="6" fill="#2563eb"/>
+  <rect x="814" y="608" width="80" height="112" rx="6" fill="#16a34a"/>
+  <rect x="954" y="680" width="80" height="40" rx="6" fill="#7c3aed"/>
+  <rect x="1094" y="720" width="80" height="0" rx="6" fill="#f97316"/>
+  <text x="660" y="760" fill="#667085" font-family="Arial" font-size="13" font-weight="700">Algebra</text>
+  <text x="806" y="760" fill="#667085" font-family="Arial" font-size="13" font-weight="700">Writing</text>
+  <text x="950" y="760" fill="#667085" font-family="Arial" font-size="13" font-weight="700">Python</text>
+  <text x="1090" y="760" fill="#667085" font-family="Arial" font-size="13" font-weight="700">History</text>
+</svg>
